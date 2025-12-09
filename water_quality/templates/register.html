@@ -1,0 +1,79 @@
+
+
+            <!-- Header Start -->
+           {% include 'header.html' %}
+            <!-- Header End -->
+        
+
+        <!-- Modal Search Start -->
+        <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-fullscreen">
+                <div class="modal-content rounded-0">
+                    <div class="modal-header">
+                        <h4 class="modal-title mb-0" id="exampleModalLabel">Search by keyword</h4>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body d-flex align-items-center">
+                        <div class="input-group w-75 mx-auto d-flex">
+                            <input type="search" class="form-control p-3" placeholder="keywords" aria-describedby="search-icon-1">
+                            <span id="search-icon-1" class="input-group-text btn border p-3"><i class="fa fa-search text-white"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Modal Search End -->
+
+        <!-- Contact Start -->
+        <div class="container-fluid contact bg-light py-5">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-lg-12 h-100 wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="text-center mx-auto pb-5" style="max-width: 800px;">
+                            <h4 class="text-uppercase text-primary">Let’s Register</h4>
+                            <h6 class=" text-capitalize mb-3">Type your Details to Register with us</h6>
+                            <p class="mb-0">This register form helps you to register with us so you could use our services in improving the Quality of your Water <a class="text-primary fw-bold">Register Now</a>.</p>
+                        </div>
+                        <form method="post" enctype="multipart/form-data">
+                         {% csrf_token %}
+                            <div class="row g-4">
+                                <div class="col-lg-12 col-xl-6">
+                                    <div class="form-floating">
+                                        <input type="text" name="name" class="form-control border-0" id="name" placeholder="Your Name">
+                                        <label for="name">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12 col-xl-6">
+                                    <div class="form-floating">
+                                        <input type="email" name="email" class="form-control border-0" id="email" placeholder="Your Email">
+                                        <label for="email">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12 col-xl-6">
+                                    <div class="form-floating">
+                                        <input type="phone" name="phone" class="form-control border-0" id="phone" placeholder="Phone">
+                                        <label for="phone">Your Phone</label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12 col-xl-6">
+                                    <div class="form-floating">
+                                        <input type="password" name="Password" class="form-control border-0" id="subject" placeholder="Subject">
+                                        <label for="subject">Password</label>
+                                    </div>
+                                </div>
+                              
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary w-100 py-3">Register</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        <!-- Contact End -->
+
+        <!-- Footer Start -->
+        {% include 'footer.html' %}
+        <!-- Footer End -->
